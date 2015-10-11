@@ -3,7 +3,7 @@ Welcome to the 1DV607_WS3 wiki!
 
 * [Run instructions](Run instructions)
 
-* [Class diagram](https://github.com/ej222ru/1DV607_WS3/blob/master/BlackJackModel/BlackJack.classdiagram.layout)
+* [Class diagram](https://github.com/ej222ru/1DV607_WS3/blob/master/ClassDiagram.PNG)
 * [Class description, raw format, click to open]()
 * [Database design](Database design)
 
