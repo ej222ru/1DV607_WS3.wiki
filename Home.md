@@ -1,6 +1,5 @@
 Welcome to the 1DV607_WS3 wiki!
-# Workshops
-## My WS3
+# My WS3
 
 * [Run instructions](Run instructions)
 
