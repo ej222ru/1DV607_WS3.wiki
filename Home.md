@@ -3,7 +3,7 @@ Welcome to the 1DV607_WS3 wiki!
 
 * At start you are promted to answer questions on GUI language and game rules before the actual playing can be launched
   
-* [Class diagram](https://github.com/ej222ru/1DV607_WS3/blob/master/ClassDiagram.PNG)
+* [Class diagram](https://github.com/ej222ru/1DV607_WS3/blob/master/DOC/ClassDiagram.PNG)
 
 * [Peer review on my WS3 by ?]()
 * [Peer review on my WS3 by ?]() 
